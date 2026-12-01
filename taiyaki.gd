@@ -10,4 +10,5 @@ func _process(delta: float) -> void:
 
 
 func _on_body_entered(body: Node2D) -> void:
-	pass # Replace with functi
+	get_parent().update_score()
+	queue_free()
