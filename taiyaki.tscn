@@ -4,12 +4,13 @@
 [ext_resource type="Script" uid="uid://d2rp78psp7qkq" path="res://taiyaki.gd" id="1_tj7v3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tj7v3"]
-size = Vector2(373, 230)
+size = Vector2(93, 56)
 
 [node name="taiyaki" type="Area2D" unique_id=1108532365]
 script = ExtResource("1_tj7v3")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1900822882]
+scale = Vector2(0.25, 0.25)
 texture = ExtResource("1_6txxi")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=395640902]

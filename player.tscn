@@ -7,12 +7,11 @@
 size = Vector2(132, 129)
 
 [node name="Player" type="CharacterBody2D" unique_id=213878611]
+position = Vector2(500, 584)
 script = ExtResource("1_onrkg")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=122200741]
-position = Vector2(669, 324)
 texture = ExtResource("1_4flbx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1641988186]
-position = Vector2(670, 323.5)
 shape = SubResource("RectangleShape2D_3sy6q")

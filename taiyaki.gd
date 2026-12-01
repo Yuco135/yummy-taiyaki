@@ -5,7 +5,7 @@ var speed = 200.0
 
 func _process(delta: float) -> void:
 	position.y += speed * delta
-	if position.y > 800:
+	if position.y > 875:
 		queue_free()
 
 

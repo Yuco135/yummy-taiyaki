@@ -11,4 +11,4 @@ func _on_timer_timeout() -> void:
 
 func update_score():
 	score += 1
-	$Score.text = "Score" + str(score)
+	$Score.text = "Score " + str(score)
