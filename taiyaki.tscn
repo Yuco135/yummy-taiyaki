@@ -1,3 +1,18 @@
 [gd_scene format=3 uid="uid://dbboi4xutwuex"]
 
+[ext_resource type="Texture2D" uid="uid://26pjvx8aem7" path="res://taiyaki-removebg-preview.png" id="1_6txxi"]
+[ext_resource type="Script" uid="uid://d2rp78psp7qkq" path="res://taiyaki.gd" id="1_tj7v3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tj7v3"]
+size = Vector2(373, 230)
+
 [node name="taiyaki" type="Area2D" unique_id=1108532365]
+script = ExtResource("1_tj7v3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1900822882]
+texture = ExtResource("1_6txxi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=395640902]
+shape = SubResource("RectangleShape2D_tj7v3")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
