@@ -906,13 +906,21 @@ autostart = true
 
 [node name="Score" type="Label" parent="." unique_id=908088716]
 z_index = 1
-offset_left = -1152.0
+offset_left = 865.0
 offset_top = -640.0
-offset_right = -890.0
+offset_right = 1147.0
 offset_bottom = -537.0
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 75
-text = "Score 0"
+text = "Score: 0"
+
+[node name="TimeLeft" type="Label" parent="." unique_id=1738360427]
+offset_left = -1147.0
+offset_top = -640.0
+offset_right = -683.0
+offset_bottom = -537.0
+theme_override_font_sizes/font_size = 75
+text = "Time Left: 90"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1886379901]
 z_index = -3
@@ -929,13 +937,6 @@ tile_map_data = PackedByteArray("AAAaACgAAQACAAAAAAAbACgAAQADAAAAAAAcACgAAQAEAAA
 tile_set = SubResource("TileSet_3sy6q")
 
 [node name="GameTimer" type="Timer" parent="." unique_id=1090297899]
-
-[node name="TimeLeft" type="Label" parent="." unique_id=1738360427]
-offset_left = -1147.0
-offset_right = -683.0
-offset_bottom = 103.0
-theme_override_font_sizes/font_size = 75
-text = "Time Left: 90"
 
 [connection signal="timeout" from="taiyaki_timer" to="." method="_on_taiyaki_timer_timeout"]
 [connection signal="timeout" from="GameTimer" to="." method="_on_game_timer_timeout"]
