@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dbboi4xutwuex"]
 
 [ext_resource type="Texture2D" uid="uid://26pjvx8aem7" path="res://taiyaki-removebg-preview.png" id="1_6txxi"]
-[ext_resource type="Script" uid="uid://d2rp78psp7qkq" path="res://taiyaki.gd" id="1_tj7v3"]
+[ext_resource type="Script" uid="uid://d2rp78psp7qkq" path="res://Essentials/taiyaki.gd" id="1_tj7v3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tj7v3"]
 size = Vector2(93, 56)

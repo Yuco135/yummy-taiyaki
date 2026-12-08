@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dbpe6o5exyb2v"]
 
 [ext_resource type="Texture2D" uid="uid://modidokwkq87" path="res://icon.svg" id="1_4flbx"]
-[ext_resource type="Script" uid="uid://bey10r8mu7w4j" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Script" uid="uid://bey10r8mu7w4j" path="res://Essentials/player.gd" id="1_onrkg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
 size = Vector2(132, 129)
@@ -15,3 +15,11 @@ texture = ExtResource("1_4flbx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1641988186]
 shape = SubResource("RectangleShape2D_3sy6q")
+
+[node name="dash_timer" type="Timer" parent="." unique_id=444379061]
+wait_time = 0.2
+
+[node name="dash_again_timer" type="Timer" parent="." unique_id=1814304856]
+
+[connection signal="timeout" from="dash_timer" to="." method="_on_dash_timer_timeout"]
+[connection signal="timeout" from="dash_again_timer" to="." method="_on_dash_again_timer_timeout"]
