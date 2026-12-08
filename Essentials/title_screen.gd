@@ -2,4 +2,8 @@ extends Control
 
 
 func _on_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://Levels/medium.tscn")
+	get_tree().change_scene_to_file("res://Levels/easy.tscn")
+
+
+func _on_levels_pressed() -> void:
+	get_tree().change_scene_to_file("res://Essentials/levels.tscn")

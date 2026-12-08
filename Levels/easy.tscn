@@ -896,7 +896,7 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_5vw27")
 sources/1 = SubResource("TileSetAtlasSource_kek77")
 
-[node name="Node2D" type="Node2D" unique_id=577489201]
+[node name="Easy" type="Node2D" unique_id=577489201]
 script = ExtResource("1_64y1s")
 
 [node name="Player" parent="." unique_id=213878611 instance=ExtResource("2_d4epi")]
