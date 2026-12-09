@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://df3qglnwgagw1"]
+[gd_scene format=3 uid="uid://cfvgnvynipi3o"]
 
-[ext_resource type="Script" uid="uid://dkompblstg5df" path="res://Essentials/win_screen.gd" id="1_l2arl"]
+[ext_resource type="Script" uid="uid://c5kvr5r2tonph" path="res://Essentials/Win Scene/win_screen_hard.gd" id="1_c1ne8"]
 
 [node name="Win screen" type="Control" unique_id=1759262929]
 layout_mode = 3
@@ -9,7 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_l2arl")
+script = ExtResource("1_c1ne8")
 
 [node name="Restart" type="Button" parent="." unique_id=1434278643]
 layout_mode = 1
