@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://mn1bnh55rigk" path="res://Levels/hard.gd" id="1_x2g34"]
 [ext_resource type="PackedScene" uid="uid://dbpe6o5exyb2v" path="res://Essentials/player.tscn" id="2_07vbn"]
-[ext_resource type="Texture2D" uid="uid://bri41kimyj20a" path="res://image.png" id="3_hduqo"]
-[ext_resource type="Texture2D" uid="uid://wljh6yoku1n1" path="res://GandalfHardcore City Tiles/Building Tiles 32x32.png" id="5_i8blw"]
-[ext_resource type="Texture2D" uid="uid://c6g71r3knegqt" path="res://GandalfHardcore City Tiles/GandalfHardcore city tiles 32x32.png" id="6_e2vr7"]
+[ext_resource type="Texture2D" uid="uid://bri41kimyj20a" path="res://Art/image.png" id="3_hduqo"]
+[ext_resource type="Texture2D" uid="uid://wljh6yoku1n1" path="res://Art/GandalfHardcore City Tiles/Building Tiles 32x32.png" id="5_i8blw"]
+[ext_resource type="Texture2D" uid="uid://c6g71r3knegqt" path="res://Art/GandalfHardcore City Tiles/GandalfHardcore city tiles 32x32.png" id="6_e2vr7"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5vw27"]
 texture = ExtResource("5_i8blw")

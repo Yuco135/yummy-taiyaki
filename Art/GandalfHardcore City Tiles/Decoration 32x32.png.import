@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bww4t0mg314ni"
-path="res://.godot/imported/City background layer1.png-7e7174cc5c31bb882bfc301175842406.ctex"
+uid="uid://om14idorcgqx"
+path="res://.godot/imported/Decoration 32x32.png-9e77ffed24f562fbb2fc30ca570af699.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://GandalfHardcore City Tiles/City background layer1.png"
-dest_files=["res://.godot/imported/City background layer1.png-7e7174cc5c31bb882bfc301175842406.ctex"]
+source_file="res://Art/GandalfHardcore City Tiles/Decoration 32x32.png"
+dest_files=["res://.godot/imported/Decoration 32x32.png-9e77ffed24f562fbb2fc30ca570af699.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://26pjvx8aem7"
-path="res://.godot/imported/taiyaki-removebg-preview.png-caf298cb33a5bb1e2e075a4ca7bb4bcd.ctex"
+uid="uid://dwfyb27ntm1ti"
+path="res://.godot/imported/City background layer2.png-80bca659ce0126663db90a7b70553e08.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://taiyaki-removebg-preview.png"
-dest_files=["res://.godot/imported/taiyaki-removebg-preview.png-caf298cb33a5bb1e2e075a4ca7bb4bcd.ctex"]
+source_file="res://Art/GandalfHardcore City Tiles/City background layer2.png"
+dest_files=["res://.godot/imported/City background layer2.png-80bca659ce0126663db90a7b70553e08.ctex"]
 
 [params]
 

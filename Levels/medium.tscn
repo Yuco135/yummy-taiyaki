@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://qp1ni5a3km7i" path="res://Levels/medium.gd" id="1_k008h"]
 [ext_resource type="PackedScene" uid="uid://dbpe6o5exyb2v" path="res://Essentials/player.tscn" id="2_nipck"]
-[ext_resource type="Texture2D" uid="uid://bri41kimyj20a" path="res://image.png" id="3_hvuvl"]
+[ext_resource type="Texture2D" uid="uid://dlhqqgtqqg4dk" path="res://Art/GandalfHardcore City Tiles/City background.png" id="3_k008h"]
 [ext_resource type="PackedScene" uid="uid://dbboi4xutwuex" path="res://Essentials/taiyaki.tscn" id="4_664ry"]
-[ext_resource type="Texture2D" uid="uid://wljh6yoku1n1" path="res://GandalfHardcore City Tiles/Building Tiles 32x32.png" id="5_gtp40"]
-[ext_resource type="Texture2D" uid="uid://c6g71r3knegqt" path="res://GandalfHardcore City Tiles/GandalfHardcore city tiles 32x32.png" id="6_ur5uh"]
+[ext_resource type="Texture2D" uid="uid://wljh6yoku1n1" path="res://Art/GandalfHardcore City Tiles/Building Tiles 32x32.png" id="5_gtp40"]
+[ext_resource type="Texture2D" uid="uid://c6g71r3knegqt" path="res://Art/GandalfHardcore City Tiles/GandalfHardcore city tiles 32x32.png" id="6_ur5uh"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5vw27"]
 texture = ExtResource("5_gtp40")
@@ -930,11 +930,11 @@ offset_bottom = -537.0
 theme_override_font_sizes/font_size = 75
 text = "Time Left: 90"
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1886379901]
+[node name="background" type="Sprite2D" parent="." unique_id=1886379901]
 z_index = -3
-position = Vector2(0.99989986, 8)
-scale = Vector2(2.1629627, 2.131579)
-texture = ExtResource("3_hvuvl")
+position = Vector2(-0.21846007, 4.1184087)
+scale = Vector2(2.2504265, 3.721859)
+texture = ExtResource("3_k008h")
 
 [node name="taiyaki" parent="." unique_id=1108532365 instance=ExtResource("4_664ry")]
 position = Vector2(0, -693)

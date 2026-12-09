@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b2q00l2dje34x"]
 
 [ext_resource type="Script" uid="uid://bsdmu776ymeem" path="res://Essentials/levels.gd" id="1_lry1o"]
-[ext_resource type="Texture2D" uid="uid://bri41kimyj20a" path="res://image.png" id="2_jhc3t"]
+[ext_resource type="Texture2D" uid="uid://bri41kimyj20a" path="res://Art/image.png" id="2_jhc3t"]
 
 [node name="Title Screen" type="Control" unique_id=851810562]
 layout_mode = 3

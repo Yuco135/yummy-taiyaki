@@ -7,3 +7,7 @@ func _on_restart_pressed() -> void:
 
 func _on_home_pressed() -> void:
 	get_tree().change_scene_to_file("res://Essentials/title_screen.tscn")
+
+
+func _on_next_level_pressed() -> void:
+	get_tree().change_scene_to_file("res://Levels/medium.tscn")
