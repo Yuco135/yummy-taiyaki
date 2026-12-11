@@ -6,3 +6,5 @@ Play 3 different levels each different difficulty
 Download the game files and then go to godot and insert the game files there and boom you can play it
 
 P.S: Still being developed so might be things that are wrong sorry
+
+NO AI USED. 
