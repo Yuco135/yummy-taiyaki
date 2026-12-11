@@ -4,7 +4,7 @@ var health = 3
 var score = 0 
 var taiyaki_scene = preload("res://Essentials/taiyaki.tscn")
 var bad_taiyaki_scene = preload("res://Essentials/bad_taiyaki.tscn")
-var time_left = 90
+var time_left = 120
 
 func _on_taiyaki_timer_timeout() -> void:
 	var taiyaki = taiyaki_scene.instantiate()
@@ -22,7 +22,7 @@ func update_score():
 func _on_game_timer_timeout() -> void:
 	$TimeLeft.text = "Time Left: %d" % time_left
 	if time_left == 0:
-		get_tree().change_scene_to_file("res://Essentials/win_screen.tscn")
+		get_tree().change_scene_to_file("res://Essentials/Win Scene/win_screen_ez.tscn")
 	print(time_left)
 	time_left -= 1
 

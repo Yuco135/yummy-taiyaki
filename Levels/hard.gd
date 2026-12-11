@@ -24,7 +24,7 @@ func update_score():
 func _on_game_timer_timeout() -> void:
 	$TimeLeft.text = "Time Left: %d" % time_left
 	if time_left == 0:
-		get_tree().change_scene_to_file("res://Essentials/win_screen.tscn")
+		get_tree().change_scene_to_file("res://Essentials/Win Scene/win_screen_hard.tscn")
 	print(time_left)
 	time_left -= 1
 
