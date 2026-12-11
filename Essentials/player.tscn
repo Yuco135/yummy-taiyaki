@@ -198,7 +198,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
-size = Vector2(112, 144)
+size = Vector2(97, 144)
 
 [node name="Player" type="CharacterBody2D" unique_id=213878611]
 position = Vector2(500, 584)
@@ -208,10 +208,11 @@ script = ExtResource("1_onrkg")
 position = Vector2(4, -10)
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_r3swg")
-animation = &"jump"
+animation = &"run"
+frame_progress = 0.5739625
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1641988186]
-position = Vector2(11, -1)
+position = Vector2(3.5, -1)
 shape = SubResource("RectangleShape2D_3sy6q")
 
 [node name="dash_timer" type="Timer" parent="." unique_id=444379061]
