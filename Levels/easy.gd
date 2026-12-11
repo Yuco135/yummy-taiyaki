@@ -16,13 +16,13 @@ func update_score():
 	score += 1
 	$Score.text = "Score " + str(score)
 	if score == 25:
-		get_tree().change_scene_to_file("res://win_screen.tscn")
+		get_tree().change_scene_to_file("res://Essentials/Win Scene/win_screen_ez.tscn")
 
 
 func _on_game_timer_timeout() -> void:
 	$TimeLeft.text = "Time Left: %d" % time_left
 	if time_left == 0:
-		get_tree().change_scene_to_file("res://Essentials/Win Scene/win_screen_ez.tscn")
+		get_tree().change_scene_to_file("res://Essentials/Lose Scene/lose_screen_ez.tscn")
 	print(time_left)
 	time_left -= 1
 
