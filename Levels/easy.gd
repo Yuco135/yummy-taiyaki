@@ -9,7 +9,7 @@ var time_left = 90
 func _on_taiyaki_timer_timeout() -> void:
 	var taiyaki = taiyaki_scene.instantiate()
 	taiyaki.speed = 100
-	taiyaki.position = Vector2(randf_range(-500, 1100.0), -650)
+	taiyaki.position = Vector2(randf_range(-1000, 1100.0), -650)
 	add_child(taiyaki)
 
 func update_score():
@@ -37,5 +37,5 @@ func lose_health():
 func _on_bad_taiyaki_timer_timeout() -> void:
 	var bad_taiyaki = bad_taiyaki_scene.instantiate()
 	bad_taiyaki.speed = 100
-	bad_taiyaki.position = Vector2(randf_range(-500, 1100.0), -650)
+	bad_taiyaki.position = Vector2(randf_range(-1000, 1100.0), -650)
 	add_child(bad_taiyaki)

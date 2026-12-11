@@ -900,6 +900,7 @@ sources/1 = SubResource("TileSetAtlasSource_kek77")
 script = ExtResource("1_64y1s")
 
 [node name="Player" parent="." unique_id=213878611 instance=ExtResource("2_d4epi")]
+position = Vector2(0, 562)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1113213318]
 position = Vector2(0, 8)
@@ -935,6 +936,7 @@ theme_override_font_sizes/font_size = 75
 text = "Score: 0"
 
 [node name="TimeLeft" type="Label" parent="." unique_id=1738360427]
+z_index = 2
 offset_left = -1147.0
 offset_top = -640.0
 offset_right = -683.0
@@ -943,6 +945,7 @@ theme_override_font_sizes/font_size = 75
 text = "Time Left: 90"
 
 [node name="Health" type="Label" parent="." unique_id=1754337943]
+z_index = 2
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5

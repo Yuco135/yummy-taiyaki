@@ -935,6 +935,7 @@ theme_override_font_sizes/font_size = 75
 text = "Score: 0"
 
 [node name="TimeLeft" type="Label" parent="." unique_id=1136012391]
+z_index = 2
 offset_left = -1147.0
 offset_top = -640.0
 offset_right = -683.0
@@ -943,6 +944,7 @@ theme_override_font_sizes/font_size = 75
 text = "Time Left: 90"
 
 [node name="Health" type="Label" parent="." unique_id=1573088595]
+z_index = 2
 anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
