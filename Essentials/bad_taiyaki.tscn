@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ccs3wbte06it2"]
 
 [ext_resource type="Script" uid="uid://c4bjao3go3h7" path="res://Essentials/bad_taiyaki.gd" id="1_ek6wh"]
-[ext_resource type="Texture2D" uid="uid://c1go5wa3b1jiw" path="res://Art/3 Dude_Monster/Rock1.png" id="2_ek6wh"]
+[ext_resource type="Texture2D" uid="uid://b8k8r66fansto" path="res://Art/bomb pixel art.png" id="2_ek6wh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tj7v3"]
 size = Vector2(93, 56)
@@ -10,8 +10,8 @@ size = Vector2(93, 56)
 script = ExtResource("1_ek6wh")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1900822882]
-position = Vector2(0.5000019, -9.536743e-07)
-scale = Vector2(11.625001, 7)
+position = Vector2(-0.99999857, -3.9999995)
+scale = Vector2(0.08382449, 0.03854167)
 texture = ExtResource("2_ek6wh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=395640902]

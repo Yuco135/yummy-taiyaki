@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://co2jmw0xrwc2u"]
+
+[ext_resource type="Script" uid="uid://by71qmti0dqon" path="res://tutorial.gd" id="1_ehuit"]
+[ext_resource type="Texture2D" uid="uid://b8k8r66fansto" path="res://Art/bomb pixel art.png" id="1_yb1ct"]
+[ext_resource type="Texture2D" uid="uid://26pjvx8aem7" path="res://Art/taiyaki-removebg-preview.png" id="2_ehuit"]
+
+[node name="Tutorial" type="Control" unique_id=278637036]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ehuit")
+
+[node name="Movement" type="Label" parent="." unique_id=1770074408]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -71.5
+offset_top = -11.5
+offset_right = 71.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "WASD-Movement  
+          Q-Dash"
+
+[node name="BombPixelArt" type="Sprite2D" parent="." unique_id=1534647745]
+position = Vector2(925, 339)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("1_yb1ct")
+
+[node name="Bomb" type="Label" parent="." unique_id=1623769871]
+layout_mode = 0
+offset_left = 819.0
+offset_top = 229.0
+offset_right = 1056.0
+offset_bottom = 278.0
+text = "  Bomb makes you lose a heart
+    3 hearts lost and you lose"
+
+[node name="TaiyakiRemovebgPreview" type="Sprite2D" parent="." unique_id=814026968]
+position = Vector2(240.00006, 349)
+scale = Vector2(0.3140002, 0.28700003)
+texture = ExtResource("2_ehuit")
+
+[node name="Label" type="Label" parent="." unique_id=2019331887]
+layout_mode = 0
+offset_left = 141.0
+offset_top = 245.0
+offset_right = 332.0
+offset_bottom = 268.0
+text = "Collect 25 taiyakis to win"
+
+[node name="Start" type="Button" parent="." unique_id=1537768540]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -52.0
+offset_top = -67.5
+offset_right = 52.0
+offset_bottom = -36.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Go to level 1"
+
+[node name="Menu" type="Button" parent="." unique_id=1161766271]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -26.5
+offset_top = 48.5
+offset_right = 26.5
+offset_bottom = 79.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Menu"
+
+[connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Menu" to="." method="_on_menu_pressed"]
