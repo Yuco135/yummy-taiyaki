@@ -208,8 +208,8 @@ script = ExtResource("1_onrkg")
 position = Vector2(4, -10)
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_r3swg")
-animation = &"run"
-frame_progress = 0.5739625
+animation = &"idle"
+autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1641988186]
 position = Vector2(3.5, -1)

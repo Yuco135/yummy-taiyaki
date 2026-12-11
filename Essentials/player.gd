@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 const SPEED = 700.0
 const DASH_SPEED = 1300.0
-const JUMP_VELOCITY = -500.0
+const JUMP_VELOCITY = -700.0
 
 var dashing = false
 var can_dash = true
