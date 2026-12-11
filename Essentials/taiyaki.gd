@@ -8,7 +8,6 @@ func _process(delta: float) -> void:
 	if position.y > 875:
 		queue_free()
 
-
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Player":
 		get_parent().update_score()

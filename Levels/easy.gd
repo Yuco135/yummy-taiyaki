@@ -1,7 +1,9 @@
 extends Node2D
 
+var health = 3
 var score = 0 
 var taiyaki_scene = preload("res://Essentials/taiyaki.tscn")
+var bad_taiyaki_scene = preload("res://Essentials/bad_taiyaki.tscn")
 var time_left = 90
 
 func _on_taiyaki_timer_timeout() -> void:
@@ -23,3 +25,15 @@ func _on_game_timer_timeout() -> void:
 		get_tree().change_scene_to_file("res://Essentials/win_screen.tscn")
 	print(time_left)
 	time_left -= 1
+
+func lose_health():
+	health -= 1
+	print(health)
+	if health == 0:
+		get_tree().change_scene_to_file("res://Essentials/Lose Scene/lose_screen_ez.tscn")
+
+
+func _on_bad_taiyaki_timer_timeout() -> void:
+	var bad_taiyaki = bad_taiyaki_scene.instantiate()
+	bad_taiyaki.position = Vector2(randf_range(-500, 1100.0), -650)
+	add_child(bad_taiyaki)
