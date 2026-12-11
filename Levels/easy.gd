@@ -28,6 +28,7 @@ func _on_game_timer_timeout() -> void:
 
 func lose_health():
 	health -= 1
+	$Health.text = "Health: " + str(health)
 	print(health)
 	if health == 0:
 		get_tree().change_scene_to_file("res://Essentials/Lose Scene/lose_screen_ez.tscn")
@@ -35,5 +36,6 @@ func lose_health():
 
 func _on_bad_taiyaki_timer_timeout() -> void:
 	var bad_taiyaki = bad_taiyaki_scene.instantiate()
+	bad_taiyaki.speed = 100
 	bad_taiyaki.position = Vector2(randf_range(-500, 1100.0), -650)
 	add_child(bad_taiyaki)

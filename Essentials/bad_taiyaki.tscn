@@ -6,7 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tj7v3"]
 size = Vector2(93, 56)
 
-[node name="taiyaki" type="Area2D" unique_id=1108532365]
+[node name="bad_taiyaki" type="Area2D" unique_id=1108532365]
 script = ExtResource("1_ek6wh")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1900822882]
