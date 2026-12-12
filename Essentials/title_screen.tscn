@@ -13,8 +13,8 @@ grow_vertical = 2
 script = ExtResource("1_bgwj6")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=14516710]
-position = Vector2(575.99994, 324)
-scale = Vector2(1.0666667, 1.0657895)
+position = Vector2(665.4999, 324)
+scale = Vector2(1.2324075, 1.0657895)
 texture = ExtResource("2_nobdi")
 
 [node name="Label" type="Label" parent="." unique_id=1980201044]
