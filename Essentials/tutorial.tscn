@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://co2jmw0xrwc2u"]
 
-[ext_resource type="Script" uid="uid://by71qmti0dqon" path="res://tutorial.gd" id="1_ehuit"]
+[ext_resource type="Script" uid="uid://by71qmti0dqon" path="res://Essentials/tutorial.gd" id="1_ehuit"]
 [ext_resource type="Texture2D" uid="uid://b8k8r66fansto" path="res://Art/bomb pixel art.png" id="1_yb1ct"]
 [ext_resource type="Texture2D" uid="uid://26pjvx8aem7" path="res://Art/taiyaki-removebg-preview.png" id="2_ehuit"]
 

@@ -13,7 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://dvjfryrsl2ywu" path="res://Art/Japan Bg/Mountain_Front.png" id="11_yh2ck"]
 [ext_resource type="Texture2D" uid="uid://dojdw011xrt67" path="res://Art/Japan Bg/Mountain_Middle.png" id="12_futij"]
 [ext_resource type="Texture2D" uid="uid://cfhm3pl3twlv2" path="res://Art/Japan Bg/Shrine_Single.png" id="13_eb65r"]
-[ext_resource type="PackedScene" uid="uid://dv775874ietlf" path="res://pause_menu.tscn" id="14_yh2ck"]
+[ext_resource type="PackedScene" uid="uid://dv775874ietlf" path="res://Essentials/pause_menu.tscn" id="14_yh2ck"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5vw27"]
 texture = ExtResource("5_i8blw")

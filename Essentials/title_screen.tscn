@@ -61,5 +61,17 @@ grow_vertical = 2
 text = "Levels
 "
 
+[node name="warning" type="Label" parent="." unique_id=530782360]
+layout_mode = 0
+offset_left = 183.0
+offset_top = 433.0
+offset_right = 1031.0
+offset_bottom = 565.0
+theme_override_font_sizes/font_size = 30
+text = "WARNING: there is a bug where 
+if you press menu in the pause screen and go to the menu 
+none of the buttons will work"
+horizontal_alignment = 1
+
 [connection signal="pressed" from="Start" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Levels" to="." method="_on_levels_pressed"]
