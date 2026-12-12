@@ -920,9 +920,11 @@ tile_set = SubResource("TileSet_3sy6q")
 autostart = true
 
 [node name="bad_taiyaki_timer" type="Timer" parent="." unique_id=1830969820]
+wait_time = 2.0
 autostart = true
 
 [node name="GameTimer" type="Timer" parent="." unique_id=1090297899]
+wait_time = 3.0
 autostart = true
 
 [node name="Score" type="Label" parent="." unique_id=908088716]

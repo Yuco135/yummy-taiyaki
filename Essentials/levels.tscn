@@ -38,8 +38,9 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -26.5
-offset_top = -31.0
+offset_top = -36.0
 offset_right = 26.5
+offset_bottom = -5.0
 grow_horizontal = 2
 grow_vertical = 0
 text = "Menu"
@@ -57,7 +58,7 @@ offset_right = 41.5
 offset_bottom = -43.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "Easy level
+text = "Level 1: Hokkaido
 
 "
 
@@ -74,7 +75,7 @@ offset_right = 56.0
 offset_bottom = 7.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "Medium level
+text = "Level 2: Osaka
 
 "
 
@@ -91,7 +92,7 @@ offset_right = 43.5
 offset_bottom = 57.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "Hard level
+text = "Level 3: Mt.Fuji
 
 "
 
