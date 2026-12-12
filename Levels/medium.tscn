@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://dbboi4xutwuex" path="res://Essentials/taiyaki.tscn" id="4_664ry"]
 [ext_resource type="Texture2D" uid="uid://wljh6yoku1n1" path="res://Art/GandalfHardcore City Tiles/Building Tiles 32x32.png" id="5_gtp40"]
 [ext_resource type="Texture2D" uid="uid://c6g71r3knegqt" path="res://Art/GandalfHardcore City Tiles/GandalfHardcore city tiles 32x32.png" id="6_ur5uh"]
+[ext_resource type="PackedScene" uid="uid://dv775874ietlf" path="res://pause_menu.tscn" id="7_nipck"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5vw27"]
 texture = ExtResource("5_gtp40")
@@ -968,6 +969,8 @@ offset_bottom = -914.0
 grow_horizontal = 2
 theme_override_font_sizes/font_size = 125
 text = "Health: 3"
+
+[node name="Pause Menu" parent="." unique_id=353276043 instance=ExtResource("7_nipck")]
 
 [connection signal="timeout" from="taiyaki_timer" to="." method="_on_taiyaki_timer_timeout"]
 [connection signal="timeout" from="bad_taiyaki_timer" to="." method="_on_bad_taiyaki_timer_timeout"]

@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://dvjfryrsl2ywu" path="res://Art/Japan Bg/Mountain_Front.png" id="11_yh2ck"]
 [ext_resource type="Texture2D" uid="uid://dojdw011xrt67" path="res://Art/Japan Bg/Mountain_Middle.png" id="12_futij"]
 [ext_resource type="Texture2D" uid="uid://cfhm3pl3twlv2" path="res://Art/Japan Bg/Shrine_Single.png" id="13_eb65r"]
+[ext_resource type="PackedScene" uid="uid://dv775874ietlf" path="res://pause_menu.tscn" id="14_yh2ck"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5vw27"]
 texture = ExtResource("5_i8blw")
@@ -1023,6 +1024,8 @@ position = Vector2(908.99994, 527)
 scale = Vector2(0.94192636, 1.6611111)
 texture = ExtResource("8_e2vr7")
 flip_h = true
+
+[node name="Pause Menu" parent="." unique_id=353276043 instance=ExtResource("14_yh2ck")]
 
 [connection signal="timeout" from="taiyaki_timer" to="." method="_on_taiyaki_timer_timeout"]
 [connection signal="timeout" from="bad_taiyaki_timer" to="." method="_on_bad_taiyaki_timer_timeout"]
