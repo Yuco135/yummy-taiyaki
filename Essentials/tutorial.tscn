@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://by71qmti0dqon" path="res://Essentials/tutorial.gd" id="1_ehuit"]
 [ext_resource type="Texture2D" uid="uid://b8k8r66fansto" path="res://Art/bomb pixel art.png" id="1_yb1ct"]
 [ext_resource type="Texture2D" uid="uid://26pjvx8aem7" path="res://Art/taiyaki-removebg-preview.png" id="2_ehuit"]
+[ext_resource type="Texture2D" uid="uid://blcyj6agm00yd" path="res://Art/Japan Bg/ramen drawing cute.png" id="4_srga0"]
 
 [node name="Tutorial" type="Control" unique_id=278637036]
 layout_mode = 3
@@ -13,6 +14,16 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ehuit")
 
+[node name="BombPixelArt" type="Sprite2D" parent="." unique_id=1534647745]
+position = Vector2(925, 339)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("1_yb1ct")
+
+[node name="TaiyakiRemovebgPreview" type="Sprite2D" parent="." unique_id=814026968]
+position = Vector2(240.00006, 349)
+scale = Vector2(0.3140002, 0.28700003)
+texture = ExtResource("2_ehuit")
+
 [node name="Movement" type="Label" parent="." unique_id=1770074408]
 layout_mode = 1
 anchors_preset = 8
@@ -20,19 +31,29 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -71.5
-offset_top = -11.5
-offset_right = 71.5
-offset_bottom = 11.5
+offset_left = -71.0
+offset_top = -30.0
+offset_right = 72.0
+offset_bottom = 19.0
 grow_horizontal = 2
 grow_vertical = 2
 text = "WASD-Movement  
           Q-Dash"
 
-[node name="BombPixelArt" type="Sprite2D" parent="." unique_id=1534647745]
-position = Vector2(925, 339)
-scale = Vector2(0.05, 0.05)
-texture = ExtResource("1_yb1ct")
+[node name="Movement2" type="Label" parent="." unique_id=1706237917]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = 23.0
+offset_right = 80.0
+offset_bottom = 48.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Get 25 points to win"
 
 [node name="Bomb" type="Label" parent="." unique_id=1623769871]
 layout_mode = 0
@@ -43,18 +64,21 @@ offset_bottom = 278.0
 text = "  Bomb makes you lose a heart
     3 hearts lost and you lose"
 
-[node name="TaiyakiRemovebgPreview" type="Sprite2D" parent="." unique_id=814026968]
-position = Vector2(240.00006, 349)
-scale = Vector2(0.3140002, 0.28700003)
-texture = ExtResource("2_ehuit")
-
-[node name="Label" type="Label" parent="." unique_id=2019331887]
+[node name="Ramen" type="Label" parent="." unique_id=596939279]
 layout_mode = 0
-offset_left = 141.0
-offset_top = 245.0
-offset_right = 332.0
-offset_bottom = 268.0
-text = "Collect 25 taiyakis to win"
+offset_left = 427.0
+offset_top = 99.0
+offset_right = 623.0
+offset_bottom = 122.0
+text = "Ramen gives you 3 points"
+
+[node name="Taiyaki" type="Label" parent="." unique_id=2019331887]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 270.0
+offset_right = 320.0
+offset_bottom = 293.0
+text = "Each Taiyaki is 1 point"
 
 [node name="Start" type="Button" parent="." unique_id=1537768540]
 layout_mode = 1
@@ -85,6 +109,11 @@ offset_bottom = 79.5
 grow_horizontal = 2
 grow_vertical = 2
 text = "Menu"
+
+[node name="RamenDrawingCute" type="Sprite2D" parent="." unique_id=1693297698]
+position = Vector2(583.00006, 158)
+scale = Vector2(0.23177083, 0.2265625)
+texture = ExtResource("4_srga0")
 
 [connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="Menu" to="." method="_on_menu_pressed"]
