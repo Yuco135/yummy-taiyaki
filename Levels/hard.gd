@@ -13,7 +13,7 @@ func _on_taiyaki_timer_timeout() -> void:
 	taiyaki.position = Vector2(randf_range(-1000, 1100.0), -650)
 	add_child(taiyaki)
 
-func update_score():
+func normal_update_score():
 	score += 1
 	$Score.text = "Score " + str(score)
 	if score == 25:
