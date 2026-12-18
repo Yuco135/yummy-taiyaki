@@ -25,6 +25,7 @@ func super_update_score():
 	$Score.text = "Score: " + str(score)
 	if score == 25:
 		get_tree().change_scene_to_file("res://Essentials/Win Scene/win_screen_ez.tscn")
+		
 
 
 func _on_game_timer_timeout() -> void:

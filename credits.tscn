@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bcu4mu0x3wchn"]
+
+[ext_resource type="Texture2D" uid="uid://bri41kimyj20a" path="res://Art/image.png" id="1_nm7lk"]
+[ext_resource type="Texture2D" uid="uid://3r5x5y61nqma" path="res://Art/catboy image for game jam.png" id="2_c1t8d"]
+
+[node name="credits" type="Control" unique_id=940301988]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=181021761]
+position = Vector2(576, 326)
+scale = Vector2(1.0666666, 1.0723684)
+texture = ExtResource("1_nm7lk")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1788486655]
+position = Vector2(564, 334)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_c1t8d")
+
+[node name="Label" type="Label" parent="." unique_id=1949724976]
+layout_mode = 0
+offset_left = 431.0
+offset_top = 218.0
+offset_right = 694.0
+offset_bottom = 241.0
+text = "Dev: meeeeeeeeeeeeeeeeeeeeeeee"

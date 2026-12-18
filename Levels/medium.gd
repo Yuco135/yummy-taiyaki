@@ -23,6 +23,8 @@ func super_update_score():
 	$Score.text = "Score: " + str(score)
 	if score == 25:
 		get_tree().change_scene_to_file("res://Essentials/Win Scene/win_screen_med.tscn")
+		
+
 
 func _on_game_timer_timeout() -> void:
 	$TimeLeft.text = "Time Left: %d" % time_left
@@ -54,16 +56,5 @@ func _on_bad_taiyaki_timer_timeout() -> void:
 func _on_super_taiyaki_timeout() -> void:
 	var super_taiyaki = super_taiyaki_scene.instantiate()
 	super_taiyaki.speed = 200
-	super_taiyaki.position = Vector2(randf_range(-1000, 1100.0), -650)
+	super_taiyaki.position = Vector2(randf_range(-1000, 1100.0), -1150)
 	add_child(super_taiyaki)
-
-
-
-func _on_super_party_taiyaki_timeout() -> void:
-	var super_taiyaki = super_taiyaki_scene.instantiate()
-	super_taiyaki.speed = 200
-	super_taiyaki.position = Vector2(randf_range(-1000, 1100.0), -650)
-	add_child(super_taiyaki)
-	taiyaki_timer.paused = true 
-	bad_taiyaki_timer.paused = true
-	super_taiyaki_timer.paused = true
