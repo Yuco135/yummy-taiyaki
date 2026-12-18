@@ -9,7 +9,7 @@ func _input(event: InputEvent) -> void:
 		if get_tree().paused:
 			visible = false
 			get_tree().paused = false
-		else:	
+		else:
 			visible = true
 			get_tree().paused = true
 

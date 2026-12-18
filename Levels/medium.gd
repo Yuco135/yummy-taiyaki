@@ -8,7 +8,9 @@ var taiyaki_scene = preload("res://Essentials/taiyaki.tscn")
 var bad_taiyaki_scene = preload("res://Essentials/bad_taiyaki.tscn")
 var time_left = 90
 
-
+@onready var taiyaki_timer = $taiyaki_timer
+@onready var bad_taiyaki_timer = $bad_taiyaki_timer
+@onready var super_taiyaki_timer = $super_taiyaki
 
 func normal_update_score():
 	score += 1
@@ -54,3 +56,14 @@ func _on_super_taiyaki_timeout() -> void:
 	super_taiyaki.speed = 200
 	super_taiyaki.position = Vector2(randf_range(-1000, 1100.0), -650)
 	add_child(super_taiyaki)
+
+
+
+func _on_super_party_taiyaki_timeout() -> void:
+	var super_taiyaki = super_taiyaki_scene.instantiate()
+	super_taiyaki.speed = 200
+	super_taiyaki.position = Vector2(randf_range(-1000, 1100.0), -650)
+	add_child(super_taiyaki)
+	taiyaki_timer.paused = true 
+	bad_taiyaki_timer.paused = true
+	super_taiyaki_timer.paused = true
