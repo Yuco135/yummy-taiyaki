@@ -1,5 +1,6 @@
 extends Area2D
 
+
 var speed = 200
 @onready var main_scene = get_parent()
 

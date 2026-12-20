@@ -28,7 +28,7 @@ func super_update_score():
 func _on_game_timer_timeout() -> void:
 	$TimeLeft.text = "Time Left: %d" % time_left
 	if time_left == 0:
-		get_tree().change_scene_to_file("res://lose_screen_sl.tscn")
+		get_tree().change_scene_to_file("res://Essentials/Lose Scene/lose_screen_sl.tscn")
 	print(time_left)
 	time_left -= 1
 
@@ -37,7 +37,7 @@ func lose_health():
 	$Health.text = "Health: " + str(health)
 	print(health)
 	if health == 0:
-		get_tree().change_scene_to_file("res://lose_screen_sl.tscn")
+		get_tree().change_scene_to_file("res://Essentials/Lose Scene/lose_screen_sl.tscn")
 
 func _on_bad_taiyaki_timer_timeout() -> void:
 	var bad_taiyaki = bad_taiyaki_scene.instantiate()
@@ -56,7 +56,7 @@ func _on_super_taiyaki_timeout() -> void:
 
 func _on_burning_lava_body_entered(body: Node2D) -> void:
 	if body.name == "Player":
-		get_tree().change_scene_to_file("res://lose_screen_sl.tscn")
+		get_tree().change_scene_to_file("res://Essentials/Lose Scene/lose_screen_sl.tscn")
 
 
 func _on_lava_again_timeout() -> void:

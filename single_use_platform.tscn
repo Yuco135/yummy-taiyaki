@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://b6wpgwka2uhjt" path="res://Art/Screenshot 2026-10-24 145749.png" id="1_k4wyx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w11f4"]
-size = Vector2(378, 51)
+size = Vector2(356, 51)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
 size = Vector2(373.5, 128)

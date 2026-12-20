@@ -8,7 +8,7 @@ var taiyaki_scene = preload("res://Essentials/taiyaki.tscn")
 var bad_taiyaki_scene = preload("res://Essentials/bad_taiyaki.tscn")
 var time_left = 90
 
-
+var level_scene = preload("res://Essentials/levels.tscn")
 func normal_update_score():
 	score += 1
 	$Score.text = "Score: " + str(score)

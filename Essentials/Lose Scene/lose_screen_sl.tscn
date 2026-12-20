@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ds8qtqcobc4qx"]
 
-[ext_resource type="Script" uid="uid://pwnehtps2ve3" path="res://lose_screen_sl.gd" id="1_32a4u"]
+[ext_resource type="Script" uid="uid://pwnehtps2ve3" path="res://Essentials/Lose Scene/lose_screen_sl.gd" id="1_ioat6"]
 
 [node name="Lose_screen_sl" type="Control" unique_id=347376258]
 layout_mode = 3
@@ -9,7 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_32a4u")
+script = ExtResource("1_ioat6")
 
 [node name="Label" type="Label" parent="." unique_id=34842820]
 layout_mode = 1
@@ -24,7 +24,7 @@ grow_horizontal = 2
 theme_override_font_sizes/font_size = 50
 text = "You Lose there are no restarts"
 
-[node name="Level2" type="Button" parent="." unique_id=1133241340]
+[node name="Level3" type="Button" parent="." unique_id=1133241340]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -37,7 +37,8 @@ offset_right = 72.0
 offset_bottom = 4.5
 grow_horizontal = 2
 grow_vertical = 2
-text = "Go back to level 2"
+text = "Go back to level 3
+"
 
 [node name="Menu" type="Button" parent="." unique_id=1486784865]
 layout_mode = 1
@@ -54,5 +55,5 @@ grow_horizontal = 2
 grow_vertical = 2
 text = "Menu"
 
-[connection signal="pressed" from="Level2" to="." method="_on_level_2_pressed"]
+[connection signal="pressed" from="Level3" to="." method="_on_level_3_pressed"]
 [connection signal="pressed" from="Menu" to="." method="_on_menu_pressed"]

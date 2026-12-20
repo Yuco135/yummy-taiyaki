@@ -25,7 +25,7 @@ offset_right = 45.0
 offset_bottom = -26.5
 grow_horizontal = 2
 grow_vertical = 2
-text = "Level 2"
+text = "Level 3"
 
 [node name="Restart" type="Button" parent="." unique_id=1434278643]
 layout_mode = 1
