@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://qk65khvsfgyu"]
+
+[ext_resource type="Texture2D" uid="uid://b6wpgwka2uhjt" path="res://Art/Screenshot 2026-10-24 145749.png" id="1_k4wyx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w11f4"]
+size = Vector2(732, 51)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
+size = Vector2(739, 257)
+
+[node name="single_use_platform" type="StaticBody2D" unique_id=132362756]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1848187218]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=79030452]
+position = Vector2(510, 145)
+shape = SubResource("RectangleShape2D_w11f4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=245966271]
+position = Vector2(511, 319)
+texture = ExtResource("1_k4wyx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1219349965]
+position = Vector2(509.5, 313.5)
+shape = SubResource("RectangleShape2D_3sy6q")
