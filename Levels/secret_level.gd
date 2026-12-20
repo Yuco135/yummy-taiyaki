@@ -3,6 +3,8 @@ extends Node2D
 var health = 3
 var score = 0 
 
+var lava_happening = false
+
 var super_taiyaki_scene = preload("res://Essentials/super_taiyaki.tscn")
 var bad_taiyaki_scene = preload("res://Essentials/bad_taiyaki.tscn")
 var time_left = 60
