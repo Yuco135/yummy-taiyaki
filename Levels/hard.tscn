@@ -938,9 +938,9 @@ autostart = true
 
 [node name="Score" type="Label" parent="." unique_id=908088716]
 z_index = 1
-offset_left = 1605.0
+offset_left = 1550.0
 offset_top = -1048.0
-offset_right = 1887.0
+offset_right = 1832.0
 offset_bottom = -945.0
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 75

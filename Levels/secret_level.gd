@@ -42,14 +42,14 @@ func lose_health():
 func _on_bad_taiyaki_timer_timeout() -> void:
 	var bad_taiyaki = bad_taiyaki_scene.instantiate()
 	bad_taiyaki.speed = 450
-	bad_taiyaki.position = Vector2(randf_range(-1000, 1100.0), -1150)
+	bad_taiyaki.position = Vector2(randf_range(-1850, 1825.0), -1150)
 	add_child(bad_taiyaki)
 
 
 func _on_super_taiyaki_timeout() -> void:
 	var super_taiyaki = super_taiyaki_scene.instantiate()
 	super_taiyaki.speed = 450
-	super_taiyaki.position = Vector2(randf_range(-1000, 1100.0), -1150)
+	super_taiyaki.position = Vector2(randf_range(-1850, 1825.0), -1150)
 	add_child(super_taiyaki)
 	
 
