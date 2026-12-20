@@ -58,3 +58,7 @@ func _on_super_taiyaki_timeout() -> void:
 	super_taiyaki.speed = 200
 	super_taiyaki.position = Vector2(randf_range(-1000, 1100.0), -1150)
 	add_child(super_taiyaki)
+
+
+func _on_secret_level_ent_body_entered(body: Node2D) -> void:
+	get_tree().change_scene_to_file("res://Levels/secret_level.tscn")
