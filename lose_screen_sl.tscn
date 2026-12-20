@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://ds8qtqcobc4qx"]
+
+[ext_resource type="Script" uid="uid://pwnehtps2ve3" path="res://lose_screen_sl.gd" id="1_32a4u"]
+
+[node name="Lose_screen_sl" type="Control" unique_id=347376258]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_32a4u")
+
+[node name="Label" type="Label" parent="." unique_id=34842820]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -113.5
+offset_top = 31.0
+offset_right = 113.5
+offset_bottom = 54.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 50
+text = "You Lose there are no restarts"
+
+[node name="Level2" type="Button" parent="." unique_id=1133241340]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -72.0
+offset_top = -26.5
+offset_right = 72.0
+offset_bottom = 4.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Go back to level 2"
+
+[node name="Menu" type="Button" parent="." unique_id=1486784865]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -26.5
+offset_top = 27.5
+offset_right = 26.5
+offset_bottom = 58.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Menu"
+
+[connection signal="pressed" from="Level2" to="." method="_on_level_2_pressed"]
+[connection signal="pressed" from="Menu" to="." method="_on_menu_pressed"]
