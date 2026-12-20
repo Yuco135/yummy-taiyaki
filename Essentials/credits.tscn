@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bcu4mu0x3wchn"]
 
-[ext_resource type="Texture2D" uid="uid://bri41kimyj20a" path="res://Art/image.png" id="1_nm7lk"]
-[ext_resource type="Texture2D" uid="uid://3r5x5y61nqma" path="res://Art/catboy image for game jam.png" id="2_c1t8d"]
+[ext_resource type="Script" uid="uid://k8mcivr8hogt" path="res://Essentials/credits.gd" id="1_crgfa"]
+[ext_resource type="Texture2D" uid="uid://bri41kimyj20a" path="res://Art/image.png" id="2_mcrni"]
 
 [node name="credits" type="Control" unique_id=940301988]
 layout_mode = 3
@@ -10,16 +10,12 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_crgfa")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=181021761]
 position = Vector2(576, 326)
 scale = Vector2(1.0666666, 1.0723684)
-texture = ExtResource("1_nm7lk")
-
-[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1788486655]
-position = Vector2(564, 334)
-scale = Vector2(0.3, 0.3)
-texture = ExtResource("2_c1t8d")
+texture = ExtResource("2_mcrni")
 
 [node name="Label" type="Label" parent="." unique_id=1949724976]
 layout_mode = 0
@@ -31,3 +27,10 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 25
 text = "Dev: Nicolas Rozo
 "
+
+[node name="menu" type="Button" parent="." unique_id=930025142]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[connection signal="pressed" from="menu" to="." method="_on_menu_pressed"]

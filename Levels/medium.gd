@@ -21,7 +21,7 @@ func normal_update_score():
 func super_update_score():
 	score += 3
 	$Score.text = "Score: " + str(score)
-	if score == 25:
+	if score >= 25:
 		get_tree().change_scene_to_file("res://Essentials/Win Scene/win_screen_med.tscn")
 		
 
@@ -61,4 +61,5 @@ func _on_super_taiyaki_timeout() -> void:
 
 
 func _on_secret_level_ent_body_entered(body: Node2D) -> void:
-	get_tree().change_scene_to_file("res://Levels/secret_level.tscn")
+	if body.name == "Player":
+		get_tree().change_scene_to_file("res://Levels/secret_level.tscn")

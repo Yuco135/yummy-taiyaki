@@ -17,7 +17,7 @@ func _on_taiyaki_timer_timeout() -> void:
 func normal_update_score():
 	score += 1
 	$Score.text = "Score: " + str(score)
-	if score == 25:
+	if score >= 25:
 		get_tree().change_scene_to_file("res://Essentials/Win Scene/win_screen_ez.tscn")
 		
 func super_update_score():

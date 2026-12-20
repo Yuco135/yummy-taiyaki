@@ -982,7 +982,7 @@ text = "Health: 3"
 [node name="secret_level_ent" type="Area2D" parent="." unique_id=204841798]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="secret_level_ent" unique_id=1789033227]
-position = Vector2(-2063.75, 324)
+position = Vector2(-1994, 320)
 shape = SubResource("RectangleShape2D_3sy6q")
 
 [connection signal="timeout" from="super_taiyaki" to="." method="_on_super_taiyaki_timeout"]
