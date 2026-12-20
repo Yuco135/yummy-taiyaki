@@ -1,25 +1,33 @@
 [gd_scene format=3 uid="uid://qk65khvsfgyu"]
 
+[ext_resource type="Script" uid="uid://v2q536tjmkos" path="res://single_use_platform.gd" id="1_b8v2f"]
 [ext_resource type="Texture2D" uid="uid://b6wpgwka2uhjt" path="res://Art/Screenshot 2026-10-24 145749.png" id="1_k4wyx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w11f4"]
-size = Vector2(732, 51)
+size = Vector2(378, 51)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3sy6q"]
-size = Vector2(739, 257)
+size = Vector2(373.5, 128)
 
 [node name="single_use_platform" type="StaticBody2D" unique_id=132362756]
+script = ExtResource("1_b8v2f")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1848187218]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=79030452]
-position = Vector2(510, 145)
+position = Vector2(514, 222)
 shape = SubResource("RectangleShape2D_w11f4")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=245966271]
 position = Vector2(511, 319)
+scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_k4wyx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1219349965]
-position = Vector2(509.5, 313.5)
+position = Vector2(512.25, 318)
 shape = SubResource("RectangleShape2D_3sy6q")
+
+[node name="Timer" type="Timer" parent="." unique_id=1983607159]
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
