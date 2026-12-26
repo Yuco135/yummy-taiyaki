@@ -8,6 +8,9 @@ Play 3 different levels with different levels of difficulty and there might even
 
 <img width="1258" height="630" alt="Screenshot 2026-12-10 222106" src="https://github.com/user-attachments/assets/d81b517e-f5e2-4964-92bb-33f683d0f30c" />
 
+# How to Play
+In each level you must get 25 points to win. Taiyakis give 1 point, ramen give 3 points and bombs cause you to lose a heart and if you lose all 3 hearts you die. You can use WASD or arrow keys to move and press Q to dash
+
 # Play
 [Link to play the game](https://yuco135.itch.io/yummy-taiyaki)
 
