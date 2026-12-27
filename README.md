@@ -17,7 +17,6 @@ In each level you must get 25 points to win. Taiyakis give 1 point, ramen give 3
 # Download
 Download the game files and then go to godot and insert the game files to the res part in the bottom of the godot file system
 
-P.S: Still being developed so might be things that are wrong sorry
 
 # Ai
 NO AI USED. 
