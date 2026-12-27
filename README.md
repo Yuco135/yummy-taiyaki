@@ -17,6 +17,21 @@ In each level you must get 25 points to win. Taiyakis give 1 point, ramen give 3
 # Download
 Download the game files and then go to godot and insert the game files to the res part in the bottom of the godot file system
 
+# Latest Update 
+The latest update added a secret level and heres a fun riddle to find it 
+
+Three levels you must journey through,
+But a hidden world awaits for you.
+To find the place where secrets lie,
+Climb to the mountain touching the sky.
+
+Mount Fuji is where you need to be,
+The third level holds the key.
+Travel left as far as you can go,
+And a secret path will start to show.
+
+Look closely, adventurer, don't miss the sign,
+A hidden level waits for those who find!
 
 # Ai
 NO AI USED. 
